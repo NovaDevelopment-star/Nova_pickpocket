@@ -17,5 +17,3 @@ Pickpocket local NPCs for random items and cash.
 - Enable `Config.DispatchOnFail` or `Config.DispatchOnSuccess` to notify police.
 
 
-git config --global user.name "NovaDevelopment-star"
-git config --global user.email "developmentafk@gmail.com"
